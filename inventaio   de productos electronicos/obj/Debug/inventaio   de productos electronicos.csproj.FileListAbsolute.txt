@@ -1,0 +1,10 @@
+C:\Users\Miguel\source\repos\inventaio   de productos electronicos\inventaio   de productos electronicos\bin\Debug\inventaio   de productos electronicos.exe.config
+C:\Users\Miguel\source\repos\inventaio   de productos electronicos\inventaio   de productos electronicos\bin\Debug\inventaio   de productos electronicos.exe
+C:\Users\Miguel\source\repos\inventaio   de productos electronicos\inventaio   de productos electronicos\bin\Debug\inventaio   de productos electronicos.pdb
+C:\Users\Miguel\source\repos\inventaio   de productos electronicos\inventaio   de productos electronicos\obj\Debug\inventaio   de productos electronicos.csproj.AssemblyReference.cache
+C:\Users\Miguel\source\repos\inventaio   de productos electronicos\inventaio   de productos electronicos\obj\Debug\inventaio___de_productos_electronicos.Form1.resources
+C:\Users\Miguel\source\repos\inventaio   de productos electronicos\inventaio   de productos electronicos\obj\Debug\inventaio___de_productos_electronicos.Properties.Resources.resources
+C:\Users\Miguel\source\repos\inventaio   de productos electronicos\inventaio   de productos electronicos\obj\Debug\inventaio   de productos electronicos.csproj.GenerateResource.cache
+C:\Users\Miguel\source\repos\inventaio   de productos electronicos\inventaio   de productos electronicos\obj\Debug\inventaio   de productos electronicos.csproj.CoreCompileInputs.cache
+C:\Users\Miguel\source\repos\inventaio   de productos electronicos\inventaio   de productos electronicos\obj\Debug\inventaio   de productos electronicos.exe
+C:\Users\Miguel\source\repos\inventaio   de productos electronicos\inventaio   de productos electronicos\obj\Debug\inventaio   de productos electronicos.pdb
